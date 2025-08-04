@@ -1,0 +1,15 @@
+{
+    "niche": "Fitness for busy professionals",
+    "tone": "Motivational",
+    "platforms": ["Twitter", "LinkedIn", "Instagram"],
+    "postTime": {
+      "Twitter": "08:00",
+      "Instagram": "09:00",
+      "LinkedIn": "10:00"
+    },
+    "fallbackTopics": [
+      "3 morning habits for high energy",
+      "How to eat healthy at work",
+      "Office workouts in 5 mins"
+    ]
+  }
